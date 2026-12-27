@@ -141,7 +141,7 @@ Mac                      3 hrs 47 mins       ███████████�
  Last Updated on 31/10/2026 23:08:59 UTC
 <!--END_SECTION:waka-->
 
-## GitHub Stats
+<!-- ## GitHub Stats
 
 <div class='container'>
  <img style="height: auto; width: 55%;" class="img" src="https://github-readme-stats-sigma-five.vercel.app/api?username=TyroneHe-0926&hide_border=true&include_orgs=true&show_icons=true&include_all_commits=true&theme=vue&locale=en" />
@@ -150,4 +150,4 @@ Mac                      3 hrs 47 mins       ███████████�
  <img style="height: auto; width: 40%;" class="img" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=TyroneHe-0926&hide=css,scss,html&langs_count=8&hide_border=true&include_orgs=true&layout=compact&theme=vue&locale=en" /></div>
 </div>
 
-![Snake animation](https://github.com/TyroneHe-0926/TyroneHe-0926/blob/output/github-snake.gif)
+![Snake animation](https://github.com/TyroneHe-0926/TyroneHe-0926/blob/output/github-snake.gif) -->
